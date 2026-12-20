@@ -1,0 +1,253 @@
+{
+  "slug": "or-noir",
+  "name": "Maison Aurèle",
+  "tagline": "Cafés de terroir, torréfiés à la commande.",
+  "logo": "logos/or-noir.svg",
+  "theme": "or-noir",
+  "palette": {},
+  "fonts": {},
+  "kind": "cafe",
+  "currency": "€",
+  "disclaimer": { "enabled": false, "agency": "Studio Démo" },
+  "nav": {
+    "links": [
+      { "label": "Torréfaction", "target": "torrefaction" },
+      { "label": "Origine", "target": "origine" },
+      { "label": "Arômes", "target": "roue" },
+      { "label": "Rituel", "target": "rituel" }
+    ],
+    "shop": "Boutique"
+  },
+  "stats": [
+    { "label": "Temp.", "value": 93, "unit": "°C", "decimals": 0 },
+    { "label": "Pression", "value": 9, "unit": "bar", "decimals": 0 },
+    { "label": "Extraction", "value": 27, "unit": "s", "decimals": 0 }
+  ],
+  "scenes": {
+    "hero": {
+      "label": "Accueil",
+      "sequence": "or-noir/hero",
+      "scrollLength": 2.5,
+      "eyebrow": "Torréfaction à la commande",
+      "title": "LE NOIR A / *un goût d'or.*",
+      "body": "Quatre cafés de terroir, torréfiés par lots de douze kilos. Expédiés sous quarante-huit heures, quand le grain est à son sommet.",
+      "ctaPrimary": "Découvrir la gamme",
+      "ctaSecondary": "Trouver mon café"
+    },
+    "plongee": {
+      "label": "Extraction",
+      "sequence": "or-noir/plongee",
+      "scrollLength": 3,
+      "eyebrow": "L'extraction",
+      "title": "VINGT-SEPT SECONDES, / *pas une de plus.*",
+      "body": "Dix-huit grammes de mouture, neuf bars, une eau à 93 °C. La crème se referme comme une soie noisette. Tout se joue là.",
+      "giant": "CRÈME",
+      "hotspots": [
+        { "label": "Crème noisette", "x": 50, "y": 52, "side": "right" },
+        { "label": "18 g → 36 g", "x": 38, "y": 64, "side": "left" }
+      ]
+    },
+    "torrefaction": {
+      "label": "Torréfaction",
+      "sequence": "or-noir/torrefaction",
+      "scrollLength": 3.5,
+      "eyebrow": "Le feu",
+      "title": "LE GRAIN CHANTE À *196 degrés.*",
+      "body": "Vert, il sent le foin. À 196 °C il craque, libère ses sucres, brunit. Nous coupons la chauffe à l'oreille, quelques secondes avant l'amertume.",
+      "giant": "BRAISE",
+      "tempStart": 20,
+      "tempEnd": 220,
+      "unit": "°C",
+      "steps": [
+        { "at": 150, "label": "Séchage" },
+        { "at": 172, "label": "Brunissement" },
+        { "at": 196, "label": "Premier crac" },
+        { "at": 220, "label": "Développement" }
+      ]
+    },
+    "origine": {
+      "label": "Origine",
+      "sequence": "or-noir/origine",
+      "scrollLength": 3,
+      "eyebrow": "Le terroir",
+      "title": "CULTIVÉ PLUS HAUT QUE *les nuages.*",
+      "body": "À 2 050 mètres, la cerise mûrit lentement à l'ombre des grands arbres. Le froid des nuits concentre les sucres. La tasse s'en souvient.",
+      "giant": "ORIGINE",
+      "altitude": 2050,
+      "altitudeUnit": "m",
+      "region": "Éthiopie · Guji",
+      "farm": "Ferme Wolena Dabo",
+      "coords": "5°51′N · 38°58′E"
+    },
+    "grain": {
+      "label": "Grain",
+      "sequence": "or-noir/grain",
+      "scrollLength": 3,
+      "eyebrow": "Le temps",
+      "title": "QUATRE-VINGT-DIX JOURS POUR *un seul grain.*",
+      "body": "Cueilli à la main, séché au soleil sur lits surélevés, reposé en sacs de jute. Rien n'est pressé. Le feu ne vient qu'à la fin.",
+      "days": 90,
+      "steps": [
+        { "label": "Récolte", "value": "9 jours" },
+        { "label": "Séchage", "value": "21 jours" },
+        { "label": "Repos", "value": "60 jours" },
+        { "label": "Torréfaction", "value": "12 min" }
+      ]
+    },
+    "roue": {
+      "label": "Arômes",
+      "eyebrow": "La roue des arômes",
+      "title": "CE QUE LA TASSE *vous murmure.*",
+      "body": "Neuf notes, quatre familles. Parcourez la roue : chaque note désigne les cafés qui la portent."
+    },
+    "rituel": {
+      "label": "Rituel",
+      "eyebrow": "Votre rituel",
+      "title": "TROIS QUESTIONS, *un seul café.*",
+      "body": "Dites-nous comment vous buvez. Nous vous dirons quoi moudre.",
+      "questions": [
+        {
+          "id": "moment",
+          "title": "À quelle heure votre café compte-t-il le plus ?",
+          "options": [
+            { "tag": "matin", "label": "Le matin", "hint": "La première tasse, avant les mots" },
+            { "tag": "apres-midi", "label": "L'après-midi", "hint": "Une pause nette, l'esprit clair" },
+            { "tag": "soir", "label": "Le soir", "hint": "Après le dîner, sans veiller" }
+          ]
+        },
+        {
+          "id": "methode",
+          "title": "Comment le préparez-vous ?",
+          "options": [
+            { "tag": "espresso", "label": "Espresso", "hint": "Court, dense, couronné de crème" },
+            { "tag": "filtre", "label": "Filtre", "hint": "Limpide, long, tout en nuances" },
+            { "tag": "piston", "label": "Piston", "hint": "Rond, charnu, quatre minutes d'attente" }
+          ]
+        },
+        {
+          "id": "gout",
+          "title": "Quelle saveur vous retient ?",
+          "options": [
+            { "tag": "gourmand", "label": "Gourmande", "hint": "Cacao, noisette, caramel blond" },
+            { "tag": "fruite", "label": "Fruitée", "hint": "Cerise noire, pêche, acidité vive" },
+            { "tag": "floral", "label": "Florale", "hint": "Jasmin, bergamote, finale de thé" }
+          ]
+        }
+      ],
+      "resultEyebrow": "Votre accord",
+      "addToCart": "Ajouter au panier",
+      "restart": "Recommencer"
+    },
+    "gamme": {
+      "label": "Gamme",
+      "eyebrow": "La gamme",
+      "title": "QUATRE CAFÉS, *quatre caractères.*",
+      "body": "Chaque lot est torréfié après votre commande, puis scellé dans l'heure. En grains ou moulu pour votre méthode.",
+      "addToCart": "Ajouter au panier"
+    },
+    "final": {
+      "label": "Maison",
+      "eyebrow": "La maison",
+      "title": "LA PROCHAINE TASSE / *vous attend.*",
+      "body": "Une lettre par mois. Les nouvelles récoltes, les lots rares, les jours de torréfaction. Rien d'autre.",
+      "newsletterLabel": "Votre e-mail",
+      "newsletterCta": "Recevoir la lettre",
+      "newsletterDone": "Merci. À très vite."
+    }
+  },
+  "aromas": [
+    { "id": "cacao", "label": "Cacao", "family": "Gourmand", "color": "#A8714D" },
+    { "id": "noisette", "label": "Noisette grillée", "family": "Gourmand", "color": "#B9966A" },
+    { "id": "caramel", "label": "Caramel blond", "family": "Gourmand", "color": "#CF9A52" },
+    { "id": "cerise-noire", "label": "Cerise noire", "family": "Fruité", "color": "#A9505F" },
+    { "id": "peche", "label": "Pêche de vigne", "family": "Fruité", "color": "#DBA583" },
+    { "id": "bergamote", "label": "Bergamote", "family": "Fruité", "color": "#C8BC6A" },
+    { "id": "jasmin", "label": "Jasmin", "family": "Floral", "color": "#DDD4B0" },
+    { "id": "vanille", "label": "Vanille", "family": "Épicé", "color": "#D8C493" },
+    { "id": "cardamome", "label": "Cardamome", "family": "Épicé", "color": "#9DAA80" }
+  ],
+  "products": [
+    {
+      "id": "minuit-dore",
+      "name": "Minuit Doré",
+      "origin": "Brésil · Cerrado Mineiro",
+      "tasting": "Un espresso de velours : cacao profond, noisette grillée, longue finale de caramel blond.",
+      "notes": ["cacao", "noisette", "caramel"],
+      "details": [
+        { "label": "Procédé", "value": "Nature" },
+        { "label": "Altitude", "value": "1 150 m" },
+        { "label": "Torréfaction", "value": "Médium foncé" }
+      ],
+      "price": 14.5,
+      "weight": "250 g",
+      "image": "packs/or-noir-minuit-dore.webp",
+      "ambient": "#6B3A0F",
+      "tags": ["matin", "espresso", "gourmand"]
+    },
+    {
+      "id": "aube-guji",
+      "name": "Aube Guji",
+      "origin": "Éthiopie · Guji",
+      "tasting": "Clair comme une infusion : jasmin, bergamote, puis une pêche mûre qui s'attarde.",
+      "notes": ["jasmin", "bergamote", "peche"],
+      "details": [
+        { "label": "Procédé", "value": "Lavé" },
+        { "label": "Altitude", "value": "2 050 m" },
+        { "label": "Torréfaction", "value": "Claire" }
+      ],
+      "price": 19.5,
+      "weight": "250 g",
+      "image": "packs/or-noir-aube-guji.webp",
+      "ambient": "#5A2148",
+      "tags": ["apres-midi", "filtre", "floral"]
+    },
+    {
+      "id": "rouge-huila",
+      "name": "Rouge Huila",
+      "origin": "Colombie · Huila",
+      "tasting": "Une cerise noire juteuse, relevée de cardamome, sur un fond de cacao sec.",
+      "notes": ["cerise-noire", "cardamome", "cacao"],
+      "details": [
+        { "label": "Procédé", "value": "Miel rouge" },
+        { "label": "Altitude", "value": "1 780 m" },
+        { "label": "Torréfaction", "value": "Médium" }
+      ],
+      "price": 17,
+      "weight": "250 g",
+      "image": "packs/or-noir-rouge-huila.webp",
+      "ambient": "#6E151C",
+      "tags": ["apres-midi", "espresso", "fruite"]
+    },
+    {
+      "id": "velours-noir",
+      "name": "Velours Noir",
+      "origin": "Guatemala · Huehuetenango",
+      "tasting": "Décaféiné à l'eau de source. Rond et sombre, vanille et caramel, sans la veille.",
+      "notes": ["vanille", "caramel", "cacao"],
+      "details": [
+        { "label": "Procédé", "value": "Lavé, décaféiné à l'eau" },
+        { "label": "Altitude", "value": "1 650 m" },
+        { "label": "Torréfaction", "value": "Médium foncé" }
+      ],
+      "price": 16,
+      "weight": "250 g",
+      "image": "packs/or-noir-velours-noir.webp",
+      "ambient": "#12264A",
+      "tags": ["soir", "piston", "gourmand"]
+    }
+  ],
+  "shop": {
+    "name": "Maison Aurèle · Le comptoir",
+    "address": ["14, rue des Orfèvres", "69002 Lyon"],
+    "hours": [
+      { "days": "Mardi – vendredi", "hours": "9 h – 19 h" },
+      { "days": "Samedi", "hours": "10 h – 19 h" },
+      { "days": "Dimanche – lundi", "hours": "Fermé" }
+    ],
+    "note": "Torréfaction le mardi et le jeudi. Dégustation au comptoir."
+  },
+  "links": {
+    "instagram": "#",
+    "email": "bonjour@maison-aurele.exemple.fr"
+  }
+}

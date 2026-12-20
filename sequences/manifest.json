@@ -1,0 +1,52 @@
+{
+  "or-noir/hero": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "or-noir/plongee": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "or-noir/torrefaction": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "or-noir/origine": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "or-noir/grain": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "jade/hero": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "jade/plongee": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "jade/origine": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "jade/torrefaction": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "jade/grain": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  }
+}
